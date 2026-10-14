@@ -6,7 +6,7 @@
 data
 .venv_sds310
 output
-
+.vscode
 
 # User-specific files
 *.rsuser
