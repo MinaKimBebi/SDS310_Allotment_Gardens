@@ -1,5 +1,6 @@
 ## Ignore Visual Studio temporary files, envs, downloaded data
-data
+processed
+vexcel
 .venv_sds310
 output
 .vscode
@@ -7,3 +8,4 @@ output
 my_cheetsheet_python_v3.md
 models
 archive
+parzellen_clean2056.gpkg 
