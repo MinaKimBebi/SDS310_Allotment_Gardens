@@ -9,24 +9,33 @@ The aim of this project is XXX
 ```text
 project/
 ├── code/
-│   ├── x
-│   └── x
+│   ├── 1_data_download.ipynb
+│   ├── 2_training_data.ipynb
+│   ├── 3_model_training.ipynb
+│   └── 4_postprocessing_final_val.ipynb
 ├── data/
 │   ├── raw/
+│       ├── vector/
+│           ├── clean_arealplan2056.gpkg
+│           └── split_area.gpkg
+│       └── vexcel/
 │   └── processed/
 ├── models
+├── outputs
 ├── .gitignore
 ├── README.md
-├── .env
-├── requirements.txt (XXX)
+├── requirements.txt **(XXX)**
+└── project_report.pdf **(XXX)**
 ```
 
 ## Setup
-This analysis contains Python code (Jupyter notebook). Files can be found in the "code" folder. Set up the Python environment, then run first the Jupyter Notebook in the follwoing order:
-xx
-notebook -  *what it does*
+This analysis contains Python code (Jupyter notebook). Files can be found in the "code" folder. After cloning the repository from GitHub, set up the Python environment, then run the Jupyter Notebooks in the follwing order:
+- 1_data_download.ipynb: *Downloads vexcel dataset*
+- 2_training_data.ipynb: *merges imagery and labels, generates trainng tiles*
+- 3_model_training.ipynb: *training of the model and testing on test tile*
+- 4_postprocessing_final_val.ipynb: *executes postprocessing on test, segmentening and processing final validation*
 
-For additional details on the workflow and results consult the provided report "XX".
+For additional details on the workflow and results consult the provided report "**XXX**".
 
 ### Python setup
 This project uses **venv** to manage python packages. All used packages are listed in the file *requirements.txt*
@@ -41,51 +50,3 @@ source .venv/bin/activate
 # 3. install packages
 pip install -r requirements.txt
 ```
-
-## Data cataloge
-
-
-### Dataset 1: swissimage orthophoto
-- Provider: SWISSIMAGE
-- Access URL or API: "https://data.geo.admin.ch/api/stac/v1/search"
-- Version or collection ID:"ch.swisstopo.swissimage-dop10"
-- Licence: ???
-- Citation or attribution text:
-- Data type: raster
-- Study area fit: good
-- Time period fit: okay (coverage only winter), JAN 2025
-- Resolution: 0.1m, rgb
-- Format: GeoTIFF
-- Main use in project: main data
-- Main limitation: only rbg, only leaf-off coverage
-- Decision: compare to vexcel (temporal)
-
-### Dataset 2: Vexcel orthofoto and CIR
-- Provider: Vexcel
-- Access URL or API: https://api.vexcelgroup.com/v2/ortho/extract
-- Version or collection ID: n47e9-de-bw-engen-2024
-- Licence: ???
-- Citation or attribution text:???
-- Data type: raster
-- Study area fit: good
-- Time period fit: okay (coverage only summer) 2024
-- Resolution: 7.5 cm, RGB & NIR
-- Format: geoTIFF
-- Main use in project: main data
-- Main limitation: only leaf-on data
-- Decision: use as main data, if leaf-on is not sufficient --> use swissimage dataset as reference
-
-### Dataset 3: Arealplan 
-- Provider: fgvaa (familiengarten verein Altstetten-Ablisrieden)
-- Access URL or API: -
-- Version or collection ID: -
-- Licence: ???
-- Citation or attribution text:???
-- Data type: vector(ish)
-- Study area fit: good
-- Time period fit: unknown
-- Resolution: -
-- Format: pdf
-- Main use in project: auxilliary data 
-- Main limitation: not georeferenced
-- Decision: use to help make training data
