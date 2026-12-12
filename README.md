@@ -20,6 +20,9 @@ project/
 │           └── split_area.gpkg
 │       └── vexcel/
 │   └── processed/
+│       ├── training/
+│       ├── test/
+│       └── validation
 ├── models
 ├── outputs
 ├── .gitignore
@@ -30,6 +33,7 @@ project/
 
 ## Setup
 This analysis contains Python code (Jupyter notebook). Files can be found in the "code" folder. After cloning the repository from GitHub, set up the Python environment, then run the Jupyter Notebooks in the follwing order:
+
 - 1_data_download.ipynb: *Downloads vexcel dataset*
 - 2_training_data.ipynb: *merges imagery and labels, generates trainng tiles*
 - 3_model_training.ipynb: *training of the model and testing on test tile*
