@@ -1,4 +1,4 @@
-# sds310_Biodiversity_Garden
+# SDS310 Cataloguing urban nature - mapping allotment gardens in Zurich
 *SDS310 Project Mina-Kim Bebi*
 ## Introduction
 This project is part of the UZH module SDS320 "Spatial Data Analytics"(HS26) by Hendrik Wulf. For further information visit the [course webpage](https://hendrikwulf.github.io/sds320-jb):
